@@ -1,8 +1,8 @@
 """An eye made of roses, with the same eye inside its pupil.
 
-python rose_eye.py                      the whole loop, as rose_eye.mp4
-python rose_eye.py --still 6.8          one frame, as a picture
-python rose_eye.py --name @yourname     your name on the code panel
+python fall_in.py                      the whole loop, as fall_in.mp4
+python fall_in.py --still 6.8          one frame, as a picture
+python fall_in.py --name @yourname     your name on the code panel
 """
 
 import argparse, os, subprocess, sys
@@ -441,7 +441,7 @@ def part(film, out, first, last):
 
 def main():
     a = argparse.ArgumentParser(description="An eye made of roses, with the same eye inside its pupil.")
-    a.add_argument("out", nargs="?", default="rose_eye.mp4")
+    a.add_argument("out", nargs="?", default="fall_in.mp4")
     a.add_argument("--name", default="@ojasgotbugs", help="text on the code panel")
     a.add_argument("--still", type=float, metavar="SECONDS", help="save one frame as a PNG instead")
     a.add_argument("--seconds", type=float, default=T, help="render only the first part of the loop")

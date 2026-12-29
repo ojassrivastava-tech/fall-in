@@ -1,10 +1,10 @@
-# rose-eye
+# fall-in
 
 ![the loop](docs/loop.gif)
 
 Hi, I'm **Ojas Srivastava**. I make art with code and post it as reels on [@ojasgotbugs](https://www.instagram.com/ojasgotbugs).
 
-This is my rose eye: 11,000 roses, one blue flower, and a camera that falls into the pupil and lands back where it started. I made it in Python, with no footage and no 3D software.
+This is **fall-in**: 11,000 roses, one blue flower, and a camera that falls into the pupil and lands back where it started. I made it in Python, with no footage and no 3D software.
 
 ![front and side](docs/frames.jpg)
 
@@ -13,11 +13,11 @@ This is my rose eye: 11,000 roses, one blue flower, and a camera that falls into
 You need Python 3.10 or newer and OpenGL 3.3. Built-in laptop graphics are fine.
 
 ```bash
-git clone https://github.com/ojassrivastava-tech/rose-eye.git
-cd rose-eye
+git clone https://github.com/ojassrivastava-tech/fall-in.git
+cd fall-in
 pip install -r requirements.txt
-python rose_eye.py --still 6.8    # one frame, to test
-python rose_eye.py                # the full video
+python fall_in.py --still 6.8    # one frame, to test
+python fall_in.py                # the full video
 ```
 
 ## More of my work
